@@ -8,9 +8,9 @@ Sidan handlar om konflikterna mellan jul- och påskmust. Det ska vara fakta om d
 * Nexus 6P
 * Desktop
 
-## Logg
+# Logg
 
-### 2017-04-18
+## 2017-04-18
 (Var inte på denna lektion så jag kunde inte göra något)
 
 ### Nästa lektion
