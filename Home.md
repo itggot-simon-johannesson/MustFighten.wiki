@@ -4,8 +4,8 @@
 Sidan handlar om konflikterna mellan jul- och påskmust. Det ska vara fakta om de olika brygderna, om röstning om vem som är bäst osv.
 
 ## Vilka enheter stödjer sidan främst?
-* Iphone 4
-* Nexus 6P
+* Phone
+* Tablet
 * Desktop
 
 # Logg
@@ -14,4 +14,4 @@ Sidan handlar om konflikterna mellan jul- och påskmust. Det ska vara fakta om d
 (Var inte på denna lektion så jag kunde inte göra något)
 
 ### Nästa lektion
-Då ska jag börja att koda på sidan. Jag ska utgå från mobil versionen på **Nexus 6P** och fortsätta därifrån med att göra till **Iphone 4** och **desktop**. 
+Då ska jag börja att koda på sidan. Jag ska utgå från mobil versionen på **Phone** och fortsätta därifrån med att göra till **Tablet** och **desktop**. 
