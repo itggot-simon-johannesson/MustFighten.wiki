@@ -13,5 +13,13 @@ Sidan handlar om konflikterna mellan jul- och påskmust. Det ska vara fakta om d
 ## 2017-04-18
 (Var inte på denna lektion så jag kunde inte göra något)
 
-### Nästa lektion
+### Nästa lektion:
 Då ska jag börja att koda på sidan. Jag ska utgå från mobil versionen på **Phone** och fortsätta därifrån med att göra till **Tablet** och **desktop**. 
+
+## 2017-04-25
+
+### Denna lektion:
+Idag har jag lagt till en header och en logga i mitten av den. Sedan har jag gjort en del bildhantering och skissat på hur min hemsida ska se ut. Inget just idag som var speciellt utmanande.
+
+### Nästa lektion:
+Nästa lektion ska jag fortsätta med bildhantering och lägga till nav och lite annat.
