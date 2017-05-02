@@ -23,3 +23,10 @@ Idag har jag lagt till en header och en logga i mitten av den. Sedan har jag gjo
 
 ### Nästa lektion:
 Nästa lektion ska jag fortsätta med bildhantering och lägga till nav och lite annat.
+
+## 2017-05-02
+
+### Denna lektion:
+
+
+### Nästa lektion:
