@@ -27,6 +27,7 @@ Nästa lektion ska jag fortsätta med bildhantering och lägga till nav och lite
 ## 2017-05-02
 
 ### Denna lektion:
-
+Denna lektionen har jag lagt bildhanterat, lagt till article med header, footer och divar i. Jag har också gjort så att det ändras när upplösningen ändras. Det som har varit svårt var att sätta rätt height och width på alla divar osv.
 
 ### Nästa lektion:
+Nästa lektion hade jag tänkt att börja på lite javascript och fortsätta övrigt med hemsidan. Problem som antagligen kommer att uppstå är att det blir fel med javascripten.
