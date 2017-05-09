@@ -31,3 +31,11 @@ Denna lektionen har jag lagt bildhanterat, lagt till article med header, footer 
 
 ### Nästa lektion:
 Nästa lektion hade jag tänkt att börja på lite javascript och fortsätta övrigt med hemsidan. Problem som antagligen kommer att uppstå är att det blir fel med javascripten.
+
+## 2017-05-09
+
+### Denna lektionen:
+Denna lektion har jag har jag gjort som jag sa förra lektionen: att börja med javascript. Jag fick en del problem med detta, dock har jag lärt mig lite om hur keyframe fungerar.
+
+### Nästa lektion:
+Nästa lektion ska jag fortsätta på samma ställe som jag slutade denna lektion, altså javascript. Jag tror att jag kommer stöta på liknande och nya problem som gäller just detta.
