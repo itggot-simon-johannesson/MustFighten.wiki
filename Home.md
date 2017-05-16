@@ -39,3 +39,11 @@ Denna lektion har jag har jag gjort som jag sa förra lektionen: att börja med 
 
 ### Nästa lektion:
 Nästa lektion ska jag fortsätta på samma ställe som jag slutade denna lektion, altså javascript. Jag tror att jag kommer stöta på liknande och nya problem som gäller just detta.
+
+## 2017-05-16
+
+### Denna lektionen:
+Denna lektion har jag slitit mitt hår på grund av att javascripten inte vill funka som jag vill.
+
+### Nästa lektion:
+Nästa lektion ska jag fortsätta slita mitt hår på grund av javascripten. 
