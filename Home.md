@@ -47,3 +47,11 @@ Denna lektion har jag slitit mitt hår på grund av att javascripten inte vill f
 
 ### Nästa lektion:
 Nästa lektion ska jag fortsätta slita mitt hår på grund av javascripten. 
+
+## 2017-06-02
+
+### Denna gång:
+Denna gång har jag fixat all javascript med jquery, jag har lagt till 4 sidor till som man kan komma åt med hjälp av menyn som man kan komma åt om man nu trycker på en knapp uppe i det högra hörnet.
+Jag har också lagt till en del kommentarer för att man lättare se vad som är vad och vad saker gör.
+
+Detta var sista uppdateringen.
