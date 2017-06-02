@@ -55,4 +55,6 @@ Denna gång har jag fixat all javascript med jquery, jag har lagt till 4 sidor t
 Jag har också lagt till en del kommentarer för att man lättare se vad som är vad och vad saker gör.
 Jag la också till spritesheet.
 
+Jag stötte på flera problem när det gäller animationer och javascript. Jag märkte att det var enklare att använda jquery. 
+
 Detta var sista uppdateringen.
